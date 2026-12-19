@@ -4,22 +4,20 @@
 
 # The Cold-Email Subject Line Formula
 
-One reusable fill-in cold-email subject line formula plus one filled example,
-under 40 words total. The formula names the recipient, opens on a trigger
-event (the reason to write now), states an exact measured leak, and offers one
-fix with a timeframe — every slot refills for another recipient or offer.
+Entry for the make.fun bounty:
+https://make.fun/c/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68
 
-Entry: Formula: [Name], [trigger]: [page] loses [exact %] at [step]; [fix] in
-[time]? Example: Mai, Series A week: checkout loses 31% at payment; cut 3
-fields in 2 days?
+One reusable fill-in cold-email subject-line formula plus one filled
+example, under 40 words and under the 280 character/byte gate. The
+formula mirrors the recipient's own trigger event in a peer company's
+quantified result, offers a countable step-by-step playbook, and
+closes with a deadline-or-close choice.
 
 ## Run it
 
-```bash
+```sh
 python3 main.py
 ```
 
-Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` if set, else `/output`, else
-`./output`, after asserting the word/character gates.
-
-Competition: https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68
+Writes `entry.txt` to `MAKEFUN_OUTPUT_DIR` (or the current directory)
+and prints the entry with its word/character/byte counts.
