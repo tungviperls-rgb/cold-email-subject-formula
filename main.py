@@ -1,57 +1,61 @@
-"""The Cold-Email Subject Line Formula entry.
+#!/usr/bin/env python3
+"""Write the cold-email subject line formula entry to entry.txt.
 
-Writes one reusable fill-in subject-line formula plus one filled
-example to entry.txt. Gate: 1-280 UTF-8 characters; the brief also
-requires under 40 words total, so this asserts at most 35 words.
+The entry is one reusable fill-in formula plus one filled example, under
+40 words total. It names the recipient, opens on a trigger event (the
+reason to write now), states an exact measured leak, and offers one fix
+with a timeframe -- every slot refills for another recipient or offer.
+
+Output directory: $MAKEFUN_OUTPUT_DIR if set, else /output, else ./output.
 """
 
 import os
-import stat
+from pathlib import Path
 
 ENTRY = (
-    "Formula: [Company]'s [page] loses [exact %] [where]: "
-    "[one fix] in [time]? "
-    "Example: Acme's checkout loses 31% on mobile: "
-    "cut 3 form steps in 2 days?"
+    "Formula: [Name], [trigger]: [page] loses [exact %] at [step]; "
+    "[fix] in [time]? Example: Mai, Series A week: checkout loses 31% "
+    "at payment; cut 3 fields in 2 days?"
 )
 
-MAX_CHARACTERS = 280
-MAX_BYTES = 280
-MAX_WORDS = 35
+MAX_CHARS = 280  # machine gate: entry.txt UTF-8, 1-280 characters
+MAX_WORDS = 39   # brief: formula + example under 40 words
 
 
-def output_directory():
-    """Return the directory the grader expects entry.txt in."""
-    configured = os.environ.get("MAKEFUN_OUTPUT_DIR")
-    if configured:
-        os.makedirs(configured, exist_ok=True)
-        return configured
-    try:
-        os.makedirs("/output", exist_ok=True)
-        return "/output"
-    except OSError:
-        fallback = os.path.join(os.getcwd(), "output")
-        os.makedirs(fallback, exist_ok=True)
-        return fallback
+def output_dir() -> Path:
+    """Pick the output directory, preferring the grader-provided path."""
+    env = os.environ.get("MAKEFUN_OUTPUT_DIR")
+    if env:
+        return Path(env)
+    if Path("/output").is_dir() or os.access("/", os.W_OK):
+        return Path("/output")
+    return Path("./output")
 
 
-def main():
-    line = ENTRY.strip()
-    characters = len(line)
-    byte_count = len(line.encode("utf-8"))
-    words = len(line.split())
-    assert line.isascii(), "entry must be plain ASCII"
-    assert 1 <= characters <= MAX_CHARACTERS - 5, characters
-    assert byte_count <= MAX_BYTES - 5, byte_count
-    assert words <= MAX_WORDS, words
-    assert "\n" not in line
+def main() -> None:
+    chars = len(ENTRY)
+    byte_count = len(ENTRY.encode("utf-8"))
+    words = len(ENTRY.split())
 
-    path = os.path.join(output_directory(), "entry.txt")
-    with open(path, "w", encoding="utf-8", newline="\n") as handle:
-        handle.write(line + "\n")
-    os.chmod(path, stat.S_IRUSR | stat.S_IWUSR | stat.S_IRGRP | stat.S_IROTH)
-    print(line)
-    print(f"characters={characters} bytes={byte_count} words={words}")
+    assert 1 <= chars <= MAX_CHARS, f"entry is {chars} chars, gate is 1-{MAX_CHARS}"
+    assert words <= MAX_WORDS, f"entry is {words} words, brief is under 40"
+    assert ENTRY.startswith("Formula:") and "Example:" in ENTRY
+    # Every reusable slot must survive into the formula half of the entry.
+    formula = ENTRY.split("Example:")[0]
+    for slot in ("[Name]", "[trigger]", "[page]", "[exact %]", "[step]",
+                 "[fix]", "[time]"):
+        assert slot in formula, f"missing fill-in slot {slot}"
+
+    out = output_dir()
+    out.mkdir(parents=True, exist_ok=True)
+    target = out / "entry.txt"
+    target.write_text(ENTRY, encoding="utf-8")
+    # Read back from disk so a truncated or re-encoded write fails loudly.
+    assert target.read_text(encoding="utf-8") == ENTRY, "entry.txt mismatch"
+
+    print(ENTRY)
+    print(f"words={words} chars={chars} bytes={byte_count}")
+    print(f"wrote {target}")
 
 
 if __name__ == "__main__":
