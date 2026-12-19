@@ -1,20 +1,21 @@
-"""The Cold-Email Subject Line Formula — make.fun entry v4.
+"""The Cold-Email Subject Line Formula — make.fun entry v5.
 
 One reusable fill-in subject-line formula plus one filled example,
 under 40 words and under the 280 character/byte gate. The formula
-prices the prospect's own delay per week, offers a dated pilot with
-an "or it's free" kill criterion, and asks for a one-character
-reply to see the math — no peer case study or broken page needed.
+leads with a complaint quoted from the prospect's own customers,
+shows a fix that is already drafted, and prices the ask in
+seconds — no invented savings math, peer case study, or trigger
+event needed.
 """
 
 import os
 from pathlib import Path
 
 ENTRY = (
-    "Formula: [Name] ([Company]), [metric] costs ~[$/wk]; "
-    "[N]-day pilot hits [target] or it's free: reply 1 for math? "
-    "Example: Sarah (Acme), 14-day invoice lag costs ~$9,200/wk; "
-    "14-day pilot hits 6 days or it's free: reply 1 for math?"
+    'Formula: [Name], [N] [source] said "[complaint]"; '
+    "I drafted [fix], [seconds] to check? "
+    'Example: Ana, 14 reviewers said "payment is confusing"; '
+    "I drafted 3 checkout fixes, 20 seconds to check?"
 )
 
 
@@ -30,16 +31,22 @@ def check(entry: str) -> tuple[int, int, int]:
     assert byte_count <= 275, f"byte self-cap exceeded: {byte_count} > 275"
     # Structural guard: a fill-in formula AND a filled example must both
     # survive any future edit, with every reusable slot still present.
-    for marker in ("Formula:", "Example:", "[Name]", "[Company]",
-                   "[metric]", "[$/wk]", "[N]-day", "[target]"):
+    for marker in ("Formula:", "Example:", "[Name]", "[N]", "[source]",
+                   "[complaint]", "[fix]", "[seconds]"):
         assert marker in entry, f"missing required slot/marker: {marker}"
-    # Mechanism parity: the guarantee and the one-character reply ask
-    # are the entry's engine, so each must appear in BOTH the formula
-    # and the filled example, exactly as a sender would copy them.
-    for phrase in ("or it's free", "reply 1 for math?"):
+    # Mechanism parity: the quoted complaint, the already-drafted fix
+    # and the seconds-to-check ask are the entry's engine, so each
+    # must appear in BOTH the formula and the filled example, exactly
+    # as a sender would copy them. The example must also keep its
+    # concrete numbers, or the specificity claim collapses.
+    for phrase in ('said "', "I drafted", "to check?"):
         assert entry.count(phrase) == 2, (
             f"mechanism phrase must appear in formula and example: {phrase!r}"
         )
+    example = entry.split("Example:", 1)[1]
+    assert any(char.isdigit() for char in example), (
+        "filled example lost its concrete numbers"
+    )
     return words, characters, byte_count
 
 
