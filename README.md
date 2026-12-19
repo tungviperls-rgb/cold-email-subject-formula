@@ -7,11 +7,11 @@
 Entry for the make.fun bounty:
 https://make.fun/c/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68
 
-One reusable fill-in cold-email subject-line formula plus one filled
-example, under 40 words and under the 280 character/byte gate. The
-formula prices the prospect's own delay per week, offers a dated
-pilot with an "or it's free" kill criterion, and asks for a
-one-character reply to see the math.
+A reusable fill-in subject-line pattern with one worked example,
+kept under 40 words and inside the 280 character/byte gate. The
+approach quotes a complaint from the prospect's own customers,
+mentions a fix that has already been drafted for them, and asks
+only for a few seconds of attention instead of a meeting.
 
 ## Run it
 
@@ -19,5 +19,8 @@ one-character reply to see the math.
 python3 main.py
 ```
 
-Writes `entry.txt` to `MAKEFUN_OUTPUT_DIR` (or the current directory)
-and prints the entry with its word/character/byte counts.
+Writes `entry.txt` to `MAKEFUN_OUTPUT_DIR` (or the current
+directory) and prints the entry with its word, character and byte
+counts. The script asserts its own safety caps below the official
+gates and checks that every fill-in slot and mechanism phrase
+survives in both halves of the entry.
