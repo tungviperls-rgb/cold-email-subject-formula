@@ -9,9 +9,9 @@ https://make.fun/c/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce
 
 One reusable fill-in cold-email subject-line formula plus one filled
 example, under 40 words and under the 280 character/byte gate. The
-formula mirrors the recipient's own trigger event in a peer company's
-quantified result, offers a countable step-by-step playbook, and
-closes with a deadline-or-close choice.
+formula prices the prospect's own delay per week, offers a dated
+pilot with an "or it's free" kill criterion, and asks for a
+one-character reply to see the math.
 
 ## Run it
 

@@ -1,45 +1,48 @@
-# Internal variants — The Cold-Email Subject Line Formula v3
+# Internal variants — The Cold-Email Subject Line Formula v4
 
-Gate: under 40 words, 280 characters/bytes. Judged on practicality,
-specificity, reusability. The previous entry used trigger + page-loss %
-+ fix; none of these repeats that frame. Each variant below is a
-different angle, scored informally on practicality / specificity /
+Gate: under 40 words, 280 characters/bytes; this round self-caps at
+38 words / 275 characters/bytes for margin. Judged on practicality,
+specificity, reusability. Dead mechanisms not retried: v2 trigger +
+[page] loses [%] at [step] + fix; v3 peer proof (Globex 63% / 21 days)
++ breakup "or close file?". Each variant below is a different formula
+mechanism, scored informally on practicality / specificity /
 reusability / memorability (P/S/R/M, 1–5).
 
-1. **Peer proof + breakup (WINNER)** — "Formula: [Name]: [peer-company] cut [pain-metric] [exact-%] in [days] post-[trigger-event]; [N]-step playbook by [date], or close file? Example: Linh Tran: Globex cut expense-approval delays 63% in 21 days post-hiring-38-sales-reps; 5-step playbook by Friday, or close file?" P5 S5 R5 M5. Mirrors the recipient's own trigger in a peer's result, quantifies pain and time, offers a countable asset, and ends with a deadline-or-close choice that forces a reply either way. Every slot swaps across industries.
-2. **Idle-asset waste** — "Formula: [Name]: [N] [idle-asset] = [$] idle since [date]; reclaim by [deadline] or write off? Example: Marcus: 47 unused Salesforce seats = $8,460 idle since March; reclaim by June 30 or write off?" P5 S5 R3 M4. Dollarised waste is vivid but only fits licence/asset sellers.
-3. **Broken-thing audit** — "Formula: [Name], your [page] 404s on [device] since [date] — [N]-minute fix list? Example: Priya, your pricing page 404s on iPhone since Tuesday — 6-minute fix list?" P4 S5 R3 M4. Concrete and checkable, but needs a real defect to exist.
-4. **Hiring ramp** — "Formula: [Name], [N] new [role] start [date]: cut ramp from [x] to [y] weeks? Example: Dana, 12 new SDRs start Monday: cut ramp from 9 to 5 weeks?" P4 S4 R4 M3. Strong trigger, weaker proof.
-5. **Churn save** — "Formula: [Name], [N] accounts went quiet in [days]; win-back script that saved [x%]? Example: Leo, 31 accounts went quiet in 14 days; win-back script that saved 18%?" P4 S4 R4 M3.
-6. **Competitor switch** — "Formula: [Name], [competitor]'s [N] customers switched after [event]; want their checklist? Example: Ana, RivalCo's 9 customers switched after the outage; want their checklist?" P3 S4 R4 M4. Curiosity high, can read as ambulance-chasing.
-7. **Funding spend** — "Formula: [Name], congrats on [$] — [peer] spent theirs cutting [metric] [x%]? Example: Tom, congrats on $4M — Globex spent theirs cutting CAC 27%?" P3 S4 R3 M3. Funding congrats are heavily overused.
-8. **No-show recovery** — "Formula: [Name], [x%] of demos no-show? [Peer] recovered [y] in [days]. Example: Sam, 34% of demos no-show? Globex recovered 61 in 30 days." P4 S5 R3 M3. Niche to sales teams.
-9. **Ticket backlog** — "Formula: [Name], [N] tickets older than [days]; triage rule that cleared [x%]? Example: Kim, 212 tickets older than 7 days; triage rule that cleared 44%?" P4 S5 R3 M3.
-10. **Overdue invoices** — "Formula: [Name], [$] sits [days]+ overdue; dunning sequence that collected [x%]? Example: Omar, $96k sits 60+ days overdue; dunning sequence that collected 71%?" P4 S5 R3 M3. Finance-only.
-11. **Security deadline** — "Formula: [Name], [audit] due [date]: [N] gaps [peer] closed in [days]? Example: Eve, SOC 2 due March 1: 14 gaps Globex closed in 23 days?" P4 S5 R2 M3. Urgent but narrow.
-12. **Stockout loss** — "Formula: [Name], [product] stocked out [N] days; forecast fix worth [$]? Example: Ben, SKU-441 stocked out 11 days; forecast fix worth $38k?" P4 S5 R2 M3.
-13. **CAC spike** — "Formula: [Name], CAC up [x%] since [channel change]; [peer]'s [N]-test rollback? Example: Zoe, CAC up 41% since the iOS update; Globex's 3-test rollback?" P4 S4 R3 M3.
-14. **Activation gap** — "Formula: [Name], [x%] never finish [step-1]; [peer] lifted it to [y%] in [days]? Example: Max, 58% never finish setup; Globex lifted it to 81% in 17 days?" P4 S5 R4 M3. Close to winner but no deadline/breakup pressure.
-15. **Renewal hike** — "Formula: [Name], [vendor] renews [date] at +[x%]; [N]-point exit plan? Example: Ivy, CRM renews April 1 at +18%; 6-point exit plan?" P4 S5 R3 M4.
-16. **Referral intro** — "Formula: [Name], [mutual] said ask you about [metric]; [N]-minute teardown Thursday? Example: Jay, Marta said ask you about churn; 9-minute teardown Thursday?" P3 S3 R4 M3. Needs a real mutual; risky to fake.
-17. **Pure breakup** — "Formula: [Name], close your file Friday, or send the [N]-step [result] plan? Example: Ruth, close your file Friday, or send the 4-step churn plan?" P4 S3 R5 M4. Very reusable, but no proof or quantified pain.
-18. **Teardown offer** — "Formula: [Name], recorded a [seconds]-second teardown of [asset]: [N] leaks, [$] each? Example: Cole, recorded a 90-second teardown of your funnel: 3 leaks, $2k each?" P4 S4 R4 M4. Good offer, heavier sender workload.
-19. **Seasonal deadline** — "Formula: [Name], [season] orders lock [date]; [peer] cut [metric] [x%] first? Example: Fay, Q4 orders lock Oct 15; Globex cut returns 22% first?" P3 S4 R3 M3.
-20. **One-question survey** — "Formula: [Name], one question: is [metric] above or below [benchmark]? Example: Gus, one question: is reply rate above or below 3.1%?" P3 S4 R5 M4. Easy reply, thin value promise.
+1. **Cost-of-delay + guaranteed pilot + reply-1 (WINNER)** — "Formula: [Name] ([Company]), [metric] costs ~[$/wk]; [N]-day pilot hits [target] or it's free: reply 1 for math? Example: Sarah (Acme), 14-day invoice lag costs ~$9,200/wk; 14-day pilot hits 6 days or it's free: reply 1 for math?" P5 S5 R5 M5. Prices the prospect's own delay per week, removes all risk with a dated pilot whose kill criterion is "or it's free", and asks for a one-character reply to see the calculation. No case study, trigger hunt, or peer logo needed; metric/target swap across finance, ops, sales, support, e-commerce.
+2. **Cohort percentile benchmark** — "Formula: [Name], [Company] sits at the [percentile] of [N] [peers] on [metric]; want the top-decile fixes? Example: Ben, Acme sits at the 18th percentile of 340 SaaS firms on trial conversion; want the top-decile fixes?" P4 S5 R4 M4. Ranking stings, but sender needs a real benchmark dataset.
+3. **Their own words mirrored** — "Formula: [Name], you called [goal] '[quote]' — yet [metric] moved [x%] the other way? Example: Mia, you called churn 'our #1 enemy' — yet logo churn rose 9% in Q3?" P4 S5 R3 M5. Devastating when a quote exists; research-heavy and confrontational.
+4. **Timestamped verifiable defect** — "Formula: [Name], [asset] showed [error] at [time] today; [N]-minute fix list? Example: Leo, your checkout showed a 500 error at 09:14 today; 6-minute fix list?" P4 S5 R3 M4. Checkable in seconds, but needs a real defect that morning.
+5. **A/B micro-choice diagnosis** — "Formula: [Name], is [metric] capped by [cause-A] or [cause-B]? Reply A/B, I'll send the matching fix. Example: Ana, is activation capped by onboarding emails or empty-state design? Reply A/B, I'll send the matching fix." P5 S3 R5 M4. Easiest reply of all, but no quantified pain or proof.
+6. **Anti-pitch disqualifier** — "Formula: [Name], ignore this unless [metric] exceeds [threshold]; if it does, [result] in [days]? Example: Tom, ignore this unless refunds exceed 4%; if they do, cut them 30% in 30 days?" P4 S4 R5 M4. Pattern-interrupt, yet the threshold guess can misfire.
+7. **Job-post pain mirror** — "Formula: [Name], hiring [N] [role] to fix [pain]? [Tool/process] does it in [days], no headcount. Example: Dana, hiring 3 reconcilers to fix month-end close? Auto-matching does it in 9 days, no headcount." P4 S5 R3 M4. Strong signal, limited to teams visibly hiring.
+8. **Review-complaint mirror** — "Formula: [Name], [N] of your [platform] reviews cite [complaint]; [peer-free fix] in [days]? Example: Ivy, 41 of your G2 reviews cite slow reports; cached dashboards in 12 days?" P4 S5 R3 M4. Uses customers' words, but quoting bad reviews can wound.
+9. **Recorded teardown artifact** — "Formula: [Name], recorded [seconds]s on [asset]: [N] leaks worth ~[$/mo] — send it? Example: Cole, recorded 90s on your funnel: 3 leaks worth ~$7k/mo — send it?" P4 S5 R4 M4. Tangible gift, heaviest sender workload per prospect.
+10. **Deadline they own** — "Formula: [Name], [board/audit/renewal] on [date]: [N] gaps closed by then, or explain [metric]? Example: Eve, SOC 2 audit March 1: 14 gaps closed by then, or explain access reviews?" P4 S5 R2 M3. Real urgency, narrow calendar windows.
+11. **Already-paid idle asset** — "Formula: [Name], [N] paid [asset] sat unused since [date] = [$] idle; reclaim plan? Example: Marcus, 47 paid Salesforce seats sat unused since March = $8,460 idle; reclaim plan?" P5 S5 R3 M4. Dollarised waste, fits only licence/asset sellers.
+12. **Competitor-hire signal** — "Formula: [Name], [competitor] hired [N] [role] this month; their [metric] playbook, summarised? Example: Jay, RivalCo hired 6 SDRs this month; their outbound playbook, summarised?" P3 S4 R3 M4. Curiosity high, value promise vague and possibly stale.
+13. **Seasonal capacity crunch** — "Formula: [Name], [season] volume hits [date]; [metric] held at [target] with [N] fewer [resource]? Example: Fay, Black Friday volume hits Nov 28; fulfilment held at 24h with 8 fewer temps?" P3 S4 R3 M3. Timely twice a year, dead the rest.
+14. **Renewal-hike exit** — "Formula: [Name], [vendor] renews [date] at +[x%]; [N]-point exit plan before you sign? Example: Ruth, CRM renews April 1 at +18%; 6-point exit plan before you sign?" P4 S5 R3 M4. Sharp deadline, needs renewal-date intelligence.
+15. **Quiet-cohort winback** — "Formula: [Name], [N] accounts went quiet in [days]; script that revived [x%] of a similar cohort? Example: Sam, 31 accounts went quiet in 14 days; script that revived 18% of a similar cohort?" P4 S4 R3 M3. Concrete cohort, sales/retention only.
+16. **One-number benchmark question** — "Formula: [Name], quick one: [metric] above or below [benchmark]? Either way I'll send the [N] levers. Example: Gus, quick one: reply rate above or below 3.1%? Either way I'll send the 4 levers." P4 S3 R5 M3. Frictionless, thin promise until they answer.
+17. **Math-only curiosity** — "Formula: [Name], [value-A] × [value-B] = [$] you're not collecting; want the one-line calc? Example: Omar, 212 overdue invoices × $410 avg = $86,920 you're not collecting; want the one-line calc?" P4 S5 R4 M4. Arithmetic is irresistible, but no offer or risk reversal follows it.
+18. **Mutual-name intro** — "Formula: [Name], [mutual] flagged your [metric]; [N]-minute teardown [weekday]? Example: Kim, Marta flagged your churn; 9-minute teardown Thursday?" P3 S3 R4 M3. Borrowed trust, unusable without a real mutual.
 
 ## Why variant 1 wins
 
-- Practicality: the sender only needs a peer result, the recipient's
-  trigger event, and a short playbook they already have; the
-  deadline-or-close ending gives the recipient a two-word reply path.
-- Specificity: name, peer, metric, exact %, days, trigger size, step
-  count, and weekday are all countable slots, and the example fills
-  every one with a concrete value (Linh Tran, Globex, 63%, 21 days,
-  38 sales reps, 5 steps, Friday).
-- Reusability: swapping peer/metric/trigger moves it from finance ops
-  to onboarding, churn, hiring, or support without changing structure.
-- Versus the previous entry (trigger + page-loss % + fix): this adds
-  peer proof and a breakup deadline, the two elements the winning
-  formula entries used, instead of repeating the pain-only frame.
-- Length: 35 words, 274 characters/bytes — under the 40-word and
-  280-character gates with margin, while using most of the budget.
+- Practicality: the sender needs only the prospect's own metric, a
+  rough weekly cost, and a pilot they can actually run; the
+  "or it's free" kill criterion and one-character "reply 1" make
+  saying yes nearly riskless and effortless. Unlike v3, no peer
+  case study must exist; unlike v2, no broken page must be found.
+- Specificity: name, company, metric, dollars per week, pilot
+  length, numeric target, and reply token are all countable slots,
+  and the example fills every one (Sarah, Acme, 14-day invoice lag,
+  ~$9,200/wk, 14-day pilot, 6 days, reply 1).
+- Reusability: swap metric/target and it moves to ticket backlog,
+  cart abandonment, churn, ramp time, or stockouts unchanged —
+  cost-of-delay plus a guaranteed pilot is industry-agnostic.
+- Versus v3 (peer proof + breakup): proof is replaced by the
+  prospect's own priced delay, pressure ("close file?") by risk
+  reversal ("or it's free"), and the reply ask drops to one digit.
+- Length: 37 words, 229 characters/bytes — inside the 40-word and
+  280-character gates with deliberate margin (self-cap 38/275).
